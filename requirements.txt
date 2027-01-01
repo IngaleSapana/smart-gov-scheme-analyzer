@@ -1,0 +1,8 @@
+streamlit
+pypdf
+pymupdf
+Pillow
+langchain-text-splitters
+scikit-learn
+rank-bm25
+google-genai
